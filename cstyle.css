@@ -1,0 +1,12 @@
+.btn{
+    display: block;
+    background: #ff000000;
+    margin: 50px auto;
+    width: fit-content;
+    border: 1px solid #000000;
+    padding: 14px 50px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #ff0000;
+    transition: 0.5s;
+}
